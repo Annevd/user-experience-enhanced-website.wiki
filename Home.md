@@ -19,7 +19,7 @@ Welcome to the user-experience-enhanced-website wiki!
 
 ### Week 2:
 - [ ] Workshop Perceived Performance
-- [ ] Responsive Images
+- [ ] Workshop Responsive Images
 - [ ] Code/design review enhanced website
 - [ ] We love web
 
