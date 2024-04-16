@@ -2,15 +2,15 @@ Welcome to the user-experience-enhanced-website wiki!
 
 ## DLC
 
-- [💡 Analyseren]()
-- [✏️ Ontwerpen]()
-- [🔨 Bouwen]()
-- [🖥️ Integreren]()
-- [🎮 Testen]()
+- [💡 Analyseren](https://github.com/Annevd/user-experience-enhanced-website/wiki/1.-Analyseren)
+- [✏️ Ontwerpen](https://github.com/Annevd/user-experience-enhanced-website/wiki/2.-Ontwerpen)
+- [🔨 Bouwen](https://github.com/Annevd/user-experience-enhanced-website/wiki/3.-Bouwen)
+- [🖥️ Integreren](https://github.com/Annevd/user-experience-enhanced-website/wiki/4.-Integreren)
+- [🎮 Testen](https://github.com/Annevd/user-experience-enhanced-website/wiki/5.-Testen)
 
 ### Overig
 
-- [🏃‍♀️ Sprint review]()
+- [🏃‍♀️ Sprint review](https://github.com/Annevd/user-experience-enhanced-website/wiki/Sprint-review)
 
 ## Sprint planning
 
