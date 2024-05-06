@@ -20,19 +20,19 @@ Welcome to the user-experience-enhanced-website wiki!
 ### Week 2:
 - [x] Workshop Perceived Performance
 - [x] Workshop Responsive Images
-- [ ] Code/design review enhanced website
-- [ ] We love web
+- [x] Code/design review enhanced website
+- [x] We love web
 
 ### Week 3:
-- [ ] Workshop Client-Side scripting voor UX
-- [ ] Sprint review
+- [x] Workshop Client-Side scripting voor UX
+- [x] Sprint review
 
 ## DoD
 
-- [ ] Je website is online gepubliceerd
+- [x] Je website is online gepubliceerd
 - [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
-- [ ] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+- [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 - [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 - [x] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
-- [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
+- [x] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
 - [x] Je hebt client-side Javascript gebruikt om de interface te verrijken
