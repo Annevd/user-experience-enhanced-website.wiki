@@ -15,7 +15,9 @@ De volgende sprint review zal plaatsvinden op
 
 ## Wat ging er goed?
 
-- 
+- Loading states
+- Responsive Images
+- Loading optimizations
 
 ## Wat kon beter?
-- 
+- Zorgen dat je de playlist ook consistent kan unliken via de client-side fetch
