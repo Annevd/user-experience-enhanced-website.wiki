@@ -5,13 +5,14 @@ Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en h
 
 ### Algemene feedback
 
-- 
+- Animaties zijn leuk. Kinderen vinden het leuk als er dingen bewegen op het scherm.
+- Kleine animaties maken het al een stuk vriendelijker.
 
 ### Persoonlijke feedback
 
-- 
+- Geef elkaar genoeg peer to peer feedback om op nieuwe ideeën en slimme manieren te komen.
 
-De volgende sprint review zal plaatsvinden op 
+De volgende sprint review zal plaatsvinden op 29 mei 13:00.
 
 ## Wat ging er goed?
 
